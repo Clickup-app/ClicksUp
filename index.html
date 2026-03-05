@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Clickup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header style="background-color:#FF3CAC; padding:15px; color:white; display:flex; align-items:center; gap:15px;">
+    <h1 style="margin:0;">Clickup</h1>
+    <div id="user-info"></div>
+  </header>
+
+  <main style="background-color:#00CED1; min-height:100vh; padding:20px;">
+    <div id="auth-section">
+      <input type="text" id="username" placeholder="Nombre de usuario">
+      <input type="file" id="photoInput">
+      <input type="email" id="email" placeholder="Correo">
+      <input type="password" id="password" placeholder="Contraseña">
+      <button id="signup-btn" style="background-color:#6A5ACD; color:white;">Registrarse</button>
+      <button id="login-btn" style="background-color:#6A5ACD; color:white;">Iniciar sesión</button>
+    </div>
+
+    <div id="post-section" style="display:none; margin-top:20px;">
+      <input type="text" id="post-text" placeholder="Escribe tu estado">
+      <input type="text" id="post-emoji" placeholder="Emoji 😄">
+      <button id="post-btn" style="background-color:#6A5ACD; color:white;">Publicar</button>
+    </div>
+
+    <div id="feed" style="margin-top:20px;"></div>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
